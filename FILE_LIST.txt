@@ -1,0 +1,64 @@
+===============================================================
+   UASIN GISHU PUBLIC PARTICIPATION WEBSITE - FILE LIST
+===============================================================
+
+PROJECT FILES CREATED:
+---------------------------------------------------------------
+
+config.php          -> Database connection & helper functions
+index.php           -> Homepage with hero, stats, news, events
+login.php           -> User login page (gradient background)
+register.php        -> User registration with ward/sub-county
+logout.php          -> Session destroy & redirect
+dashboard.php       -> Role-based dashboard (Citizen/Admin)
+feedback.php        -> Submit grievances with reference tracking
+budget.php          -> Budget documents & transparency
+events.php          -> Event listing with filters & registration
+participate.php     -> Participation channels & USSD info
+about.php           -> About page with principles
+style.css           -> Complete colorful CSS with animations
+database.sql        -> MySQL schema with sample data
+README.md           -> Full installation & setup guide
+
+---------------------------------------------------------------
+
+DESIGN FEATURES:
+---------------------------------------------------------------
+[OK] CSS Variables for easy theming
+[OK] Gradient backgrounds (animated)
+[OK] Card hover effects with shadows
+[OK] Responsive grid layouts
+[OK] Mobile-first responsive design
+[OK] Status badges & color-coded alerts
+[OK] Font Awesome icons throughout
+[OK] Smooth animations & transitions
+[OK] Dashboard sidebar layout
+[OK] Form styling with focus states
+
+---------------------------------------------------------------
+
+DATABASE TABLES:
+---------------------------------------------------------------
+- users              -> Citizens, admins, officials
+- feedback           -> Grievances & suggestions
+- consultations      -> Surveys & polls
+- survey_responses   -> Citizen survey answers
+- budget_documents   -> Financial documents
+- events             -> Forums & barazas
+- event_registrations-> User event signups
+- news               -> Announcements
+- notifications      -> User alerts
+
+---------------------------------------------------------------
+
+QUICK START:
+---------------------------------------------------------------
+1. Install XAMPP -> https://www.apachefriends.org/
+2. Copy files to: htdocs/uasingishu/
+3. Import database.sql in phpMyAdmin
+4. Visit: http://localhost/uasingishu/
+5. Login: admin@uasingishu.go.ke / admin123
+
+---------------------------------------------------------------
+
+ County Government of Uasin Gishu - 2026
